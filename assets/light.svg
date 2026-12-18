@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="284" viewBox="0 0 1120 284" role="img" aria-labelledby="name desc">
+<title id="name">Héctor Vega · Desarrollador Full Stack</title>
+<desc id="desc">Lima, Perú. Cuatro ramas conectan los proyectos ATLAS, MCONTROL, Lumina Aprende y Foli.</desc>
+<defs>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.65" fill="#8095ab" opacity=".32"/></pattern>
+<linearGradient id="fade"><stop stop-color="#eff5fa"/><stop offset="1" stop-color="#eff5fa" stop-opacity="0"/></linearGradient>
+<clipPath id="edge"><rect width="1120" height="284" rx="24"/></clipPath>
+</defs>
+<style>
+@media (prefers-reduced-motion: no-preference){
+.flow{animation:signal 6s linear infinite;stroke-dasharray:22 520;stroke-dashoffset:25}
+@keyframes signal{to{stroke-dashoffset:-517}}
+}
+</style>
+<g clip-path="url(#edge)">
+<rect width="1120" height="284" fill="#eff5fa"/>
+<rect x="522" width="600" height="284" fill="url(#dots)"/>
+<rect x="522" width="176" height="284" fill="url(#fade)"/>
+<g font-family="Arial,Helvetica,sans-serif">
+<g transform="translate(61 58)" fill="none" stroke="#006c60" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M-2 -7L-10 0L-2 7 M13 -7L21 0L13 7 M8 -10L3 10"/></g>
+<text x="98" y="65" font-size="19" font-weight="bold" letter-spacing="2.8" fill="#006c60">HcVm</text>
+<text x="46" y="161" font-weight="bold" letter-spacing="-4.3" font-size="90" fill="#102339">Héctor Vega</text>
+<text x="52" y="220" font-size="29" fill="#425974">Desarrollador Full Stack</text>
+<circle cx="386" cy="210" r="3.4" fill="#006c60"/>
+<text x="408" y="220" font-size="26" fill="#425974">Lima, Perú</text>
+</g>
+<path d="M655 143H702Q724 143 724 121V89Q724 65 748 65H819" fill="none" stroke="#8095ab" stroke-width="2.6"/>
+<path class="flow" d="M655 143H702Q724 143 724 121V89Q724 65 748 65H819" fill="none" stroke="#345cba" stroke-width="3.4" stroke-linecap="round" style="animation-delay:-0s"/>
+<g transform="translate(819 65)">
+<rect x="-32" y="-27" width="66" height="66" rx="18" fill="#cddcec"/>
+<rect x="-33" y="-33" width="66" height="66" rx="18" fill="#ffffff" stroke="#345cba" stroke-width="2"/>
+<g fill="none" stroke="#345cba" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"><path d="M-11 -15H4L12 -7V15H-11Z M3 -15V-6H12 M-5 1H5 M-5 7H2"/></g></g>
+<path d="M655 143H910Q928 143 928 125V110Q928 92 946 92H1000" fill="none" stroke="#8095ab" stroke-width="2.6"/>
+<path class="flow" d="M655 143H910Q928 143 928 125V110Q928 92 946 92H1000" fill="none" stroke="#6d4ad5" stroke-width="3.4" stroke-linecap="round" style="animation-delay:-1.43s"/>
+<g transform="translate(1000 92)">
+<rect x="-32" y="-27" width="66" height="66" rx="18" fill="#cddcec"/>
+<rect x="-33" y="-33" width="66" height="66" rx="18" fill="#ffffff" stroke="#6d4ad5" stroke-width="2"/>
+<g fill="none" stroke="#6d4ad5" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"><path d="M-15 -9L-5 0L-15 9 M1 10H15"/></g></g>
+<path d="M655 143H760Q783 143 783 166V193Q783 216 806 216H864" fill="none" stroke="#8095ab" stroke-width="2.6"/>
+<path class="flow" d="M655 143H760Q783 143 783 166V193Q783 216 806 216H864" fill="none" stroke="#007763" stroke-width="3.4" stroke-linecap="round" style="animation-delay:-2.86s"/>
+<g transform="translate(864 216)">
+<rect x="-32" y="-27" width="66" height="66" rx="18" fill="#cddcec"/>
+<rect x="-33" y="-33" width="66" height="66" rx="18" fill="#ffffff" stroke="#007763" stroke-width="2"/>
+<g fill="none" stroke="#007763" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"><path d="M0 -8Q-8 -14 -16 -11V10Q-8 7 0 13Q8 7 16 10V-11Q8 -14 0 -8V13"/></g></g>
+<path d="M655 143H955Q976 143 976 164V182Q976 203 997 203H1048" fill="none" stroke="#8095ab" stroke-width="2.6"/>
+<path class="flow" d="M655 143H955Q976 143 976 164V182Q976 203 997 203H1048" fill="none" stroke="#bc4a14" stroke-width="3.4" stroke-linecap="round" style="animation-delay:-4.29s"/>
+<g transform="translate(1048 203)">
+<rect x="-32" y="-27" width="66" height="66" rx="18" fill="#cddcec"/>
+<rect x="-33" y="-33" width="66" height="66" rx="18" fill="#ffffff" stroke="#bc4a14" stroke-width="2"/>
+<g fill="none" stroke="#bc4a14" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"><path d="M-12 7L6 -11Q9 -14 12 -11Q15 -8 12 -5L-6 13L-14 15Z M3 -8L9 -2 M-12 7L-6 13 M4 14H15"/></g></g>
+<circle cx="655" cy="143" r="19" fill="#eff5fa" stroke="#006c60" stroke-width="2"/>
+<circle cx="655" cy="143" r="8" fill="#006c60"/>
+</g></svg>
